@@ -1,0 +1,26 @@
+<div class="category">
+
+  <div class="header">
+    <p>Descrição</p>
+    <p>Categoria</p>
+    <p>Tipo</p>
+    <p>Valor</p>
+    <p>Ações</p>
+  </div>
+
+  <div
+    class="informations"
+    *ngFor="let transaction of transactionService.transactions; let i = index">
+
+    <p>{{ transaction.description }}</p>
+    <p>{{ translateCategory(transaction.category) }}</p>
+    <p>{{ translateType(transaction.type) }}</p>
+    <p>R$ {{ transaction.value }}</p>
+
+    <div class="actions">
+      <button (click)="deleteTransaction(i)">🗑️</button>
+    </div>
+
+  </div>
+
+</div>

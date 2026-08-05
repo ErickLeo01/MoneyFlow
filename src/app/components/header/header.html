@@ -1,3 +1,10 @@
 <header class="header">
-<h3> MONEYFLOW </h3> <p> Controle Financeiro</p>
+<h3> MONEYFLOW </h3>
+<p> Olá {{name}}, esse é o seu Controle Financeiro Pessoal</p>
 </header>
+
+<div class="card">
+  <p class="card-title"> Saldo Atual</p>
+  <h1 class="currentBalance"> R$ {{ currentBalance }}</h1>
+  <p class="status"> {{  checkIfTheBalanceIsPositiveOrNegative() }} </p>
+</div>

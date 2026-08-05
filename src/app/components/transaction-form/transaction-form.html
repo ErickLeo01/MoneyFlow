@@ -1,0 +1,57 @@
+<div class="form">
+  <p class="title"><span>|</span> Novo Lançamento</p>
+
+  <div class="options">
+
+    <div class="field">
+      <label for="description">Descrição</label>
+      <input
+        id="description"
+        type="text"
+        placeholder="Ex: Salário, Conta de Luz..."
+        [(ngModel)]="description">
+    </div>
+
+    <div class="field">
+      <label for="value">Valor</label>
+      <input
+        id="value"
+        type="text"
+        placeholder="0,00"
+        [(ngModel)]="value">
+    </div>
+
+    <div class="field">
+      <label for="category">Categoria</label>
+      <select id="category" [(ngModel)]="category">
+        <option value="" disabled>Selecione uma categoria</option>
+        <option value="food">Alimentação</option>
+        <option value="market">Mercado</option>
+        <option value="personal">Pessoal</option>
+        <option value="remedy">Remédio</option>
+        <option value="entertainment">Entretenimento</option>
+        <option value="transport">Transporte</option>
+        <option value="housing">Moradia</option>
+        <option value="bills">Contas</option>
+        <option value="education">Educação</option>
+        <option value="other">Outros</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="type">Tipo</label>
+      <select id="type" [(ngModel)]="type">
+        <option value="Income">Receita</option>
+        <option value="Expense">Despesa</option>
+      </select>
+    </div>
+
+  </div>
+
+  <button
+    class="button"
+    (click)="saveTransaction()">
+    Adicionar Lançamento
+  </button>
+
+</div>

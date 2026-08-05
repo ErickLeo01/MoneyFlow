@@ -1,0 +1,57 @@
+.boxs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-items: stretch;   /* garante que todos tenham a mesma altura */
+  gap: 40px;
+  width: 100%;
+  margin: 50px auto;
+  flex-wrap: wrap;           /* pra não quebrar em telas menores */
+}
+
+.box1, .box2, .box3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #ccc;
+  width: 260px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.title-box {
+  margin: 0;
+  margin-top: 12px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.income {
+  margin: 0;
+  margin-top: 8px;
+  font-weight: bold;
+  color: #32CD32;
+  text-align: center;
+}
+
+.expanses {
+  margin: 0;
+  margin-top: 8px;
+  font-weight: bold;
+  color: #ea444b;
+  text-align: center;
+}
+
+.total-transactions {
+  margin: 0;
+  margin-top: 8px;
+  font-weight: bold;
+  color: #f0aa28;
+  text-align: center;
+}
+
+.box1 img, .box2 img, .box3 img {
+  width: 60px;
+  height: 60px;
+}

@@ -1,0 +1,21 @@
+<div class="boxs">
+
+  <div class="box1">
+    <img src="receitas.png"  alt="Imagem com uma seta para cima com fundo verde indicado que é receita.">
+    <p class="title-box"> Receitas </p>
+    <h1 class="income"> R$ {{ getIncome().toFixed(2) }} </h1>
+  </div>
+
+  <div class="box2">
+    <img src="despesas.png" alt="Imagem com uma seta para baixo com fundo vermelho indicado que é despesas.">
+    <p class="title-box"> Despesas </p>
+    <h1 class="expanses"> R$ {{ getExpenses().toFixed(2) }} </h1>
+  </div>
+
+    <div class="box3">
+    <img src="lancamentos.png" alt="Imagem com uma seta para baixo com fundo vermelho indicado que é despesas.">
+    <p class="title-box"> Total de Lançamentos </p>
+    <h1 class="total-transactions"> {{ getTotalTransactions() }} </h1>
+  </div>
+
+</div>

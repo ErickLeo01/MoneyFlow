@@ -1,0 +1,45 @@
+.header > h3 {
+  margin: 20px;
+  background: #008000;
+  color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.header > p {
+  margin-top: -50px;
+  margin-left: 200px;
+  color: #fff;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #ccc;
+  border-radius: 15px;
+
+  margin: 40px;
+  padding: 40px;
+
+  gap: 20px;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 20px;
+}
+
+.currentBalance {
+  margin: 0;
+  color: #008000;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.status {
+  margin: 0;
+  font-size: 18px;
+}

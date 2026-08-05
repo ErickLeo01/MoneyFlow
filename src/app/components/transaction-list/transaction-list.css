@@ -1,0 +1,23 @@
+.header,
+.informations {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr 1fr 100px;
+  align-items: center;
+}
+
+.header {
+  background: #d3d3d3;
+  font-weight: bold;
+  padding: 15px;
+}
+
+.informations {
+  background: #fff;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.actions{
+  display: flex;
+  gap: 10px;
+}
