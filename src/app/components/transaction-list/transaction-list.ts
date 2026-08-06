@@ -13,6 +13,10 @@ export class TransactionList {
 
   constructor(public transactionService: TransactionService) {}
 
+  editTransaction(index: number) {
+  this.transactionService.startEdit(index);
+}
+
   deleteTransaction(index: number) {
     this.transactionService.removeTransaction(index);
   }

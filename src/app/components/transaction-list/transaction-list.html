@@ -18,6 +18,7 @@
     <p>R$ {{ transaction.value }}</p>
 
     <div class="actions">
+      <button (click)="editTransaction(i)">✏️</button>
       <button (click)="deleteTransaction(i)">🗑️</button>
     </div>
 

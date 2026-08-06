@@ -48,10 +48,12 @@
 
   </div>
 
-  <button
-    class="button"
-    (click)="saveTransaction()">
-    Adicionar Lançamento
-  </button>
+ <button
+  class="button"
+  (click)="saveTransaction()">
+  {{ transactionService.editingIndex !== null
+      ? 'Salvar Alteração'
+      : 'Adicionar Lançamento' }}
+</button>
 
 </div>
